@@ -37,7 +37,7 @@ simple-theme-login-site-generator/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/simple-theme-login-site-generator.git
+   git clone https://github.com/sieule/simple-theme-login-site-generator.git
    ```
 2. **Navigate to the project folder**
    ```bash
